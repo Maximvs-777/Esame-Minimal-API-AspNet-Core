@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "6XKZQ1gDW3tggwmDeUZ2kh2T9MqJeI+MmyaE0IcMpDE=",
+  "Source": "Esame_Minimal_API",
+  "BasePath": "_content/Esame_Minimal_API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
