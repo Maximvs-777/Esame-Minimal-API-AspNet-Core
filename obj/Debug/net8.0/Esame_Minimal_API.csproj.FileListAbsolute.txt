@@ -161,3 +161,4 @@ C:\Users\massi\source\repos\Esame_Minimal_API\Esame_Minimal_API\obj\Debug\net8.0
 C:\Users\massi\source\repos\Esame_Minimal_API\Esame_Minimal_API\obj\Debug\net8.0\Esame_Minimal_API.pdb
 C:\Users\massi\source\repos\Esame_Minimal_API\Esame_Minimal_API\obj\Debug\net8.0\Esame_Minimal_API.genruntimeconfig.cache
 C:\Users\massi\source\repos\Esame_Minimal_API\Esame_Minimal_API\obj\Debug\net8.0\ref\Esame_Minimal_API.dll
+C:\Users\massi\source\repos\Esame_Minimal_API\Esame_Minimal_API\obj\Debug\net8.0\Esame_Minimal_API.sourcelink.json

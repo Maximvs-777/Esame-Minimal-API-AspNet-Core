@@ -43,27 +43,6 @@ var collAutori = new List<Autore>
         Id = 2,
         Nome = "George",
         Cognome = "Orwell"
-    },
-
-    new Autore
-    {
-        Id = 3,
-        Nome = "Jane",
-        Cognome = "Austen"
-    },
-
-    new Autore
-    {
-        Id = 4,
-        Nome = "Dan",
-        Cognome = "Brown"
-    },
-
-    new Autore
-    {
-        Id = 5,
-        Nome = "Joanne",
-        Cognome = "Rowling"
     }
 };
 #endregion
@@ -87,33 +66,6 @@ var collLibri = new List<Libro>
         Genere = "Distopia",
         Anno = 1949,
         Autore = new List<Autore> { new Autore { Id = 2 }}
-    },
-
-    new Libro
-    {
-        Id = 3,
-        Titolo = "Orgoglio e Pregiudizio",
-        Genere = "Romanzo",
-        Anno = 1813,
-        Autore = new List<Autore> { new Autore { Id = 3 }}
-    },
-
-    new Libro
-    {
-        Id = 4,
-        Titolo = "Il Codice Da Vinci",
-        Genere = "Thriller",
-        Anno = 2003,
-        Autore = new List<Autore> { new Autore { Id = 4 }}
-    },
-
-    new Libro
-    {
-        Id = 5,
-        Titolo = "Harry Potter e la Pietra Filosofale",
-        Genere = "Fantasy",
-        Anno = 1997,
-        Autore = new List<Autore> { new Autore { Id = 5 }}
     }
 };
 #endregion
